@@ -1,5 +1,10 @@
 ## About Swagger
-Swagger is a documentation tool which uses OpenAPI standards to create a living documentation page. On this page, users can view available REST API resources and their methods, plus the associated requests and responses expected with those methods. Swagger also provides in-documentation testing of these methods by using a running instance of your API. 
+Swagger is a documentation tool which uses OpenAPI standards to create a living documentation page. 
+
+On this page, users can view available REST API resources and their methods, plus the associated requests and responses expected with those methods. 
+
+Swagger also provides in-documentation testing of these methods by using a running instance of your API. 
+
 Learn more at [Swagger](https://swagger.io/).
 
 ## Viewing Documentation
