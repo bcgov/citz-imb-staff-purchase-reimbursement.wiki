@@ -63,3 +63,14 @@ The reasons for including CHEFS in this project include:
 - Meets project goal of demonstrating possible CHEFS integration with custom application. 
 - Offers many tools for developers to create needed forms without having to create the form components from scratch. 
 - Can send form data directly to REST API endpoints.
+
+## Zod (Schema Validation)
+When choosing a library for schema validation, the three options most closely weighed were Yup, Zod, and Validate.js.
+
+Validate.js, while being the most established option, was the least developer friendly in terms of setup and syntax. It was highly customizable, but required a steeper learning curve. One benefit was the lack of dependancies, but it did lack a simple way of doing asynchronous validation.
+
+Yup was a familiar library to the developer involved. It offers straightforward, friendly syntax, but applying the validation to a TypeScript environment involved additional steps.
+
+Zod offered similar features to Yup but with a TypeScript-first approach. It also offered zero dependancies and builds off of earlier work with similar validation libraries. Validation with Zod generates thrown errors, which is something Yup does not do, offering a more calculated approach to error control. One downside is that it is the newest option, and therefore has the least amount of online resources. 
+
+With this comparison in mind, Zod was chosen for schema validation.
