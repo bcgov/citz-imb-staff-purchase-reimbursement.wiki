@@ -110,6 +110,8 @@ The deployment workflow used in GitHub Actions currently has the following steps
 3. Check that the OpenShift pod is running successfully.
 4. Remove previous OpenShift objects.
 
+![Deployment Workflow Diagram](https://github.com/bcgov/citz-imb-staff-purchasing-reimbursement/blob/main/wiki/images/DeploymentWorkflow.png?raw=true)
+
 Notes on OpenShift deployment:
 - The DeploymentConfig (`openshift/templates/api-deployment-config.yaml`) expects several environment variables. It gets these from the script `.github/helpers/deploy.sh` which gets them from the workflow `.github/workflows/api-build-deploy.yaml`. Some of these are explicit in the workflow. Some are GitHub secrets.
 - Script files in GitHub Actions runners will not run without permissions. Use chmod +x <filename> before running in runner, or add permissions to the file before commit with `git update-index --chmod=+x script.sh`.
