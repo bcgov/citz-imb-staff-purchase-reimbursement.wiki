@@ -131,6 +131,6 @@ Not all of these are actually secrets, but they have been abstracted to allow fo
 | ARTIFACTORY_USERNAME | my_username                   | Under <project-name>-tools in OpenShift, view Secrets, artifacts-default-ulwidl |
 | ARTIFACTORY_PASSWORD | my_password                   | Under <project-name>-tools in OpenShift, view Secrets, artifacts-default-ulwidl |
 | IMAGE_REPOSITORY     | cec1-ec1236-image-repository  | In Artifactory, the name given to your project folder. |
-| OPENSHIFT_PROJECT    | ec1236-dev                    | Visible in OpenShift |
+| OPENSHIFT_NAMESPACE  | ec1236-dev                    | Visible in OpenShift |
 | OPENSHIFT_SERVER_URL | https://...                   | In OpenShift Portal, select your username in top right and choose `Copy login command`. Follow prompts until you can see login commands. Use the address from the `Log in with this token` section. |
 | OPENSHIFT_PASSWORD   | supersecrettoken              | From your OpenShift project (e.g. ec1236-dev), select Secrets, and view the `github-actions-token-856gt`. Copy from the `token` key. |
