@@ -9,7 +9,9 @@ This was a core component of the SPR project and was one of the client's require
 
 ## Cons
 - Sending the data to an external API has a number of drawbacks.
-    - No
+    - No record of that data is stored with CHEFS. Therefore, any files uploaded are inaccessible. 
+    - A custom script must be written to send files. CHEFS only sends metadata about the file's supposed storage location.
+- The CHEFS UI is not customizable outside of placing components. This can make it seem out of place compared to the interfacing application.
 
 # GC Notify
 [GC Notify](https://notification.canada.ca/) is a notification system offered through the Government of Canada. It offers both email and text notifications based on customizable templates.
