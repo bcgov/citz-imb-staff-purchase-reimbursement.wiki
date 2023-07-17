@@ -49,3 +49,18 @@ To stop the entire application, run the following:
 4. Navigate to `/api` and run `npm run dev`.
 5. Navigate to `/app` and run `npm run dev`.
 6. View the frontend at `http://localhost:8080` or whichever port was populated in the `.env`.
+
+# Other Helpful Commands
+## /app
+| Command | Description |
+| ---     | ---         |
+|`npm run lint` | Runs ESLint, which looks for style and syntax errors.|
+|`npm run cypress:component` | Runs any component frontend tests. |
+|`npm run cypress:e2e` | Runs any end-to-end frontend tests. |
+|`npx cypress open` | Opens the Cypress GUI. |
+
+## /api
+| Command | Description |
+| ---     | ---         |
+|`npm run lint` | Runs ESLint, which looks for style and syntax errors.|
+|`npm run test` | Runs integration tests using Jest. TESTING ENV must be `true`. |
