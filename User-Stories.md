@@ -4,18 +4,18 @@
 - Leadership
 
 ## What are their goals?
-Admin:
+### Admin
 - Notified when submission is made.
 - See all the submissions.
 - Filter/sort those submissions.
 - Approve/deny those submissions (aka, update state of requests)
 - Download PDF from submissions
 
-Staff:
+### Staff
 - Visit form, submit request
 - Visit site, see my requests and their status
 
-Leadership:
+### Leadership
 - Get data from app to view in application such as PowerBI
 
 ## User Stories
