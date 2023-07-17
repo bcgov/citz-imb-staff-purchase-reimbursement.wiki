@@ -1,4 +1,4 @@
-## Setup
+# Setup
 Create a `.env` file in the root of the project. Populate it with values for each key specified in `.env.template`. 
 
 Example values
@@ -29,7 +29,7 @@ Example values
 | TEST_USERNAME         | username      | Username used for testing.                                  |
 | TEST_PASSWORD         | password      | Password used for testing.                                  |
 
-## Running
+# Running
 This project assumes that you have Docker installed on your system. If not, please install it first.
 
 [Docker](https://www.docker.com/)
@@ -41,3 +41,11 @@ To start all three local components (Frontend, API, MongoDB), run the following 
 To stop the entire application, run the following:
 
 `docker-compose down`
+
+# Developer Instructions
+1. Clone the repository with: `git clone https://github.com/bcgov/citz-imb-staff-purchasing-reimbursement.git`.
+2. Create the .env file and populate its values using the instructions mentioned above in **Setup**.
+3. Start the MongoDB container with `docker-compose up -d mongo`.
+4. Navigate to `/api` and run `npm run dev`.
+5. Navigate to `/app` and run `npm run dev`.
+6. View the frontend at `http://localhost:8080` or whichever port was populated in the `.env`.
