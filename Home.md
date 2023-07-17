@@ -9,7 +9,7 @@
   - [Leadership](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/User-Guide#leadership)
 
 ## About This Project
-The Purchase Reimbursement Application aims to streamline the process of CITZ IMB staff submitting reimbursement requests. It also aims to offer admin staff the ability to track and review requests digitally through an administrative interface.
+The Staff Purchase Reimbursement Application aims to streamline the process of CITZ: IMB staff submitting reimbursement requests as well as offer admin staff the ability to track and review requests digitally through an administrative interface.
 
 The application is composed of four parts:
 - CHEFS form for request submission
