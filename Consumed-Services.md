@@ -36,6 +36,7 @@ An in-house solution for React and Express applications has been created to more
 To use this service, developers must first obtain a client ID and client secret from the Keycloak service team. 
 
 Read more about this service [here](https://digital.gov.bc.ca/bcgov-common-components/pathfinder-sso/).
+There is also additional info on how to use the implementation of Keycloak within each `/keycloak` folder. One is located in `/app` and another in `/api`.
 
 ## Pros
 - No user info has to be stored within the SPR application.
