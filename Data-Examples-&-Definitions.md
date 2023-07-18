@@ -103,7 +103,9 @@ Once the request has entered the SPR system and users have attached the required
 ### Definition
 | Property | Definition |
 | --- | --- |
-| approvalDate |
+| approvalDate | The date approval for the purchase was obtained. |
+| fileObj | The attached file. |
+
 ## File
 The interface for this type of data is called `IFile`.
 ### Example
@@ -120,4 +122,13 @@ The interface for this type of data is called `IFile`.
 }
 ```
 ### Definition
-
+| Property | Definition |
+| --- | --- |
+| file | The base64-encoded file data. |
+| name | The name of the file. |
+| size | The size of the file in KB. |
+| date | The date the file was uploaded in ISO format. |
+| deleted | Whether the file has been automatically cleaned up by the application. |
+| downloaded | Whether the file has been previously downloaded by an admin role. |
+| removed | Whether the file was removed in the UI. Used to detect removal upon update. |
+| source | The type of record the file belongs to. e.g. purchase, approval, temp. |
