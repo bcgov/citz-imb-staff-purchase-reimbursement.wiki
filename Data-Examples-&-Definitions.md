@@ -126,7 +126,7 @@ The interface for this type of data is called `IFile`.
 | --- | --- |
 | file | The base64-encoded file data. |
 | name | The name of the file. |
-| size | The size of the file in KB. |
+| size | The size of the file in bytes. |
 | date | The date the file was uploaded in ISO format. |
 | deleted | Whether the file has been automatically cleaned up by the application. |
 | downloaded | Whether the file has been previously downloaded by an admin role. |
