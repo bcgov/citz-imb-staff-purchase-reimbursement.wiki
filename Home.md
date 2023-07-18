@@ -18,3 +18,31 @@ The application is composed of four parts:
 - NoSQL database to store request data
 
 Currently, the process for reimbursement is not well defined, and staff may attempt to submit their requests via email in a way that is difficult to standardize and complicated for admin staff to manage. The hope is that this application will remove some of the difficulties identified in the current process. 
+
+```mermaid
+mindmap
+  root((Staff Purchase Reimbursement))
+    Frontend
+      Vite.js
+      React
+      Node.js
+      Cypress
+    API
+      Express
+      Node.js
+      Jest
+      Swagger
+    Database
+      MongoDB
+      Backup Container
+    Deployment
+      GitHub Actions
+      OpenShift
+      Artifactory
+    Consumed Services
+        CHEFS
+        Keycloak
+        Jira API
+        GC Notify
+        Code Climate
+```
