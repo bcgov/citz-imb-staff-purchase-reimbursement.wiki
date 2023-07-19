@@ -1,12 +1,14 @@
 ## Contents
-- [Setup & Run Instructions](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/Setup-&-Run-Instructions)
+- [Consumed Services](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/Consumed-Services)
+- [Data Examples & Definitions](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/Data-Examples-&-Definitions)
+- [Deployment Details](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/Deployment-Details)
 - [Design Decisions](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/Design-Decisions)
+- [Project Parameters](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/Project-Parameters)
+- [Sequence Diagrams](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/Sequence-Diagrams)
+- [Setup & Run Instructions](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/Setup-&-Run-Instructions)
 - [Swagger](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/Swagger)
-- [User Stories](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/User-Stories)
 - [User Guide](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/User-Guide)
-  - [Staff](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/User-Guide#staff)
-  - [Admin](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/User-Guide#admin)
-  - [Leadership](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/User-Guide#leadership)
+- [User Stories](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/User-Stories)
 
 ## About This Project
 The Staff Purchase Reimbursement Application aims to streamline the process of CITZ: IMB staff submitting reimbursement requests as well as offer admin staff the ability to track and review requests digitally through an administrative interface.
