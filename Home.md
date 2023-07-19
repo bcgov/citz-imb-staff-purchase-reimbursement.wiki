@@ -13,7 +13,7 @@
 ## About This Project
 The Staff Purchase Reimbursement Application aims to streamline the process of CITZ: IMB staff submitting reimbursement requests as well as offer admin staff the ability to track and review requests digitally through an administrative interface.
 
-The application is composed of four parts:
+The application is composed of four main parts:
 - CHEFS form for request submission
 - Webpage for request review
 - API to supplement frontend and database interactions
