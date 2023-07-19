@@ -8,7 +8,7 @@
 - [Setup & Run Instructions](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/Setup-&-Run-Instructions)
 - [Swagger](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/Swagger)
 - [User Guide](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/User-Guide)
-- [User Stories](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/User-Stories)
+- [User Profiles](https://github.com/bcgov/citz-imb-2023-capstone-a/wiki/User-Profiles)
 
 ## About This Project
 The Staff Purchase Reimbursement Application aims to streamline the process of CITZ: IMB staff submitting reimbursement requests as well as offer admin staff the ability to track and review requests digitally through an administrative interface.
