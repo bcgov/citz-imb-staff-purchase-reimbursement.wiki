@@ -57,3 +57,9 @@ The situations where they may use the application are similar to the General Sta
 3. Receive confirmation that request has been submitted. (Maybe)
 4. Navigate to application to see the requests that I, the staff,  have submitted. Able to see details of those requests.
 5. When request is approved, I am notified of that approval. 
+
+# Supplementary Images
+![The Admin Persona](https://github.com/bcgov/citz-imb-staff-purchasing-reimbursement/blob/main/wiki/images/Janet.png)
+![The Staff Persona](https://github.com/bcgov/citz-imb-staff-purchasing-reimbursement/blob/main/wiki/images/Joel.png)
+
+
