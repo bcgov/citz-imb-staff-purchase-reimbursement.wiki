@@ -21,6 +21,8 @@ The application is composed of four parts:
 
 Currently, the process for reimbursement is not well defined, and staff may attempt to submit their requests via email in a way that is difficult to standardize and complicated for admin staff to manage. The hope is that this application will remove some of the difficulties identified in the current process. 
 
+## Component Mind Map
+
 ```mermaid
 mindmap
 %%{init: {'theme': 'default'} }%%
