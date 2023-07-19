@@ -11,20 +11,20 @@ The reimbursement request changes slightly depending on its position in the appl
 When incoming directly from CHEFS, it will have the following structure:
 ```json
 {
-    "idir": "W0A0A0A0A0A0A0A0A0A0A0A0A0A0A0A2",
-    "firstName": "Fred",
-    "lastName": "Rick",
-    "employeeId": 432423,
-    "purchases": [
+  "idir": "W0A0A0A0A0A0A0A0A0A0A0A0A0A0A0A2",
+  "firstName": "Fred",
+  "lastName": "Rick",
+  "employeeId": 432423,
+  "purchases": [
     {
       "supplier": "Can Tire",
       "purchaseDate": "2023-05-28T00:00:00-07:00",
       "cost": 77.22
     }
   ],
-    "additionalComments": "Building an office fort.",
-    "submit": true
-  }
+  "additionalComments": "Building an office fort.",
+  "submit": true
+}
 ```
 The submit field is automatically added by CHEFS, indicating that the submission was completed (as opposed to a submission draft).
 
