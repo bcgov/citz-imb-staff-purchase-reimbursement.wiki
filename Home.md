@@ -21,6 +21,7 @@ Currently, the process for reimbursement is not well defined, and staff may atte
 
 ```mermaid
 mindmap
+%%{init: {'theme': 'default'} }%%
   root((Staff Purchase Reimbursement))
     Frontend
       Vite.js
