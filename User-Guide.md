@@ -8,10 +8,13 @@ The instructions below rely on the following assumptions:
 
 # Reference Diagrams
 ## Diagram 1 - CHEFS Form
+![CHEFS Form](https://github.com/bcgov/citz-imb-staff-purchasing-reimbursement/blob/main/wiki/images/chefs.png)
 
 ## Diagram 2 - Home Page
+![Home Page](https://github.com/bcgov/citz-imb-staff-purchasing-reimbursement/blob/main/wiki/images/home.png)
 
 ## Diagram 3 - Individual Request Page
+![Individual Record Page](https://github.com/bcgov/citz-imb-staff-purchasing-reimbursement/blob/main/wiki/images/individual.png)
 
 # General Use
 ## Submit a Request
